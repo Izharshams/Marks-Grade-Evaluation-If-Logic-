@@ -1,30 +1,34 @@
-let obtainedMarks = +prompt(`please enter you'r obtained marks`);
-let totalMarks = +prompt(`please enter you'r total marks`);
-let  percentage = (obtainedMarks / totalMarks) * 100;
-if(obtainedMarks >= 900 ){
-    if(percentage >= 90 && percentage <= 100){
-        alert('your percentage is ' +  percentage  + '  and you are grade is A+') 
-    }
- 
+let obtainedMarks = +prompt("Please enter your obtained marks");
+let totalMarks = +prompt("Please enter your total marks");
+
+// Calculate percentage
+let percentage = (obtainedMarks / totalMarks) * 100;
+
+if(percentage > 100 || percentage < 0){
+      alert("invaild percentage")
 }
-else if(obtainedMarks >= 800 && obtainedMarks <= 899){
-      alert('your percentage is ' +  percentage  + '  and you are grade is A') 
+
+else if (percentage >= 90 && percentage <= 100 ) {
+    alert(`Your percentage is ${percentage}% and your grade is A+`);
 }
-else if(obtainedMarks >= 750 && obtainedMarks <=799){
-      alert('your percentage is ' +  percentage  + '  and you are grade is B+') 
+else if (percentage >= 80) {
+    alert(`Your percentage is ${percentage}% and your grade is A`);
 }
-else if(obtainedMarks >= 700 && obtainedMarks <= 749){
-      alert('your percentage is ' +  percentage  + '  and you are grade is B') 
+else if (percentage >= 75) {
+    alert(`Your percentage is ${percentage}% and your grade is B+`);
 }
-else if(obtainedMarks >= 600 && obtainedMarks <= 699 ){
-      alert('your percentage is ' +  percentage  + '  and you are grade is C') 
+else if (percentage >= 70) {
+    alert(`Your percentage is ${percentage}% and your grade is B`);
 }
-else if(obtainedMarks >= 500 && obtainedMarks <= 599){
-       alert('your percentage is ' +  percentage  + '  and you are grade is D') 
+else if (percentage >= 60) {
+    alert(`Your percentage is ${percentage}% and your grade is C`);
 }
-else if(obtainedMarks >= 430 && obtainedMarks <= 499){
-       alert('your percentage is ' +  percentage  + '  and you are grade is E') 
+else if (percentage >= 50) {
+    alert(`Your percentage is ${percentage}% and your grade is D`);
 }
-else{
-    alert('Sorry, your percentage is below the required level, so you have not passed. Please try again next time. Thank you')
+else if (percentage >= 40) {
+    alert(`Your percentage is ${percentage}% and your grade is E`);
+}
+else {
+    alert(`Your percentage is ${percentage}%. Sorry, you have failed.`);
 }
